@@ -1,0 +1,157 @@
+baseURL = 'https://www.somerled.dev/'
+title = 'Somerled Creative'
+copyright = '© Somerled Creative'
+theme = 'paper-mod'
+locale = 'en-us'
+
+ignorelogs = ['warning-partial-superfluous-prefix']
+
+enableInlineShortcodes = true
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+enableEmoji = true
+pygmentsUseClasses = true
+mainsections = ['posts']
+
+[minify]
+	disableXML = false
+	minifyOutput = true
+
+[pagination]
+	disableAliases = false
+	pagerSize = 10
+
+[languages.en]
+	label = 'English'
+	weight = 1
+
+	[languages.en.taxonomies]
+		category = 'categories'
+		tag = 'tags'
+		series = 'series'
+
+	[[languages.en.menu.main]]
+		name = 'Home'
+		url = '/'
+		weight = 1
+
+	[[languages.en.menu.main]]
+		name = 'About'
+		url = '/about/'
+		weight = 2
+
+	[[languages.en.menu.main]]
+		name = 'Projects'
+		url = '/projects/'
+		weight = 3
+
+	[[languages.en.menu.main]]
+		name = 'Archive'
+		url = '/archives/'
+		weight = 4
+
+	[[languages.en.menu.main]]
+		name = 'Tags'
+		url = '/tags/'
+		weight = 5
+
+	[[languages.en.menu.main]]
+		name = 'Categories'
+		url = '/categories/'
+		weight = 6
+
+	[[languages.en.menu.main]]
+		name = 'Search'
+		url = '/search/'
+		weight = 7
+
+[outputs]
+	home = ['HTML', 'RSS', 'JSON']
+
+[params]
+	env = 'production'
+	description = 'Godot game development technical documentation and devlog from Somerled Creative'
+	author = 'Somerled Creative'
+
+	defaultTheme = 'auto'
+	ShowShareButtons = true
+	ShowReadingTime = true
+	ShowPostNavLinks = true
+	ShowBreadCrumbs = true
+	ShowCodeCopyButtons = true
+	ShowRssButtonInSectionTermList = true
+	ShowAllPagesInArchive = true
+	ShowPageNums = true
+	ShowToc = true
+	comments = true
+
+	images = ['logo-badge.png']
+
+	# profileMode only shows profile section without posts
+	# homeInfoParams shows content + recent posts list
+	# Using homeInfoParams with custom styling for centered logo
+
+	[params.profileMode]
+		enabled = false
+
+	[params.homeInfoParams]
+		Title = ''
+		Content = '''
+<div style="text-align: center; margin-bottom: 2rem;">
+	<img src="/somerled-logo_x512.png" alt="Somerled Creative Logo" style="width: 200px; height: 200px; margin: 0 auto;" />
+	<h1 style="margin-top: 1rem; margin-bottom: 0.5rem;">Somerled Creative</h1>
+	<p style="font-size: 1.1rem; color: var(--secondary); margin-bottom: 1.5rem;">Developing Games for Fun and Profit</p>
+</div>
+
+Ahoy! And welcome to the Somerled Creative devlog. We are creating games and we're documenting out journey here. Read on to
+get a behind-the-scenes look at what we're doing.
+'''
+
+	[[params.socialIcons]]
+		name = 'steam'
+		title = 'Somerled Creative on Steam'
+		url = 'https://steamcommunity.com/id/somerled-creative/'
+
+	[[params.socialIcons]]
+		name = 'youtube'
+		title = 'Somerled Creative on YouTube'
+		url = 'https://youtube.com/somerled-creative'
+
+	[[params.socialIcons]]
+		name = 'github'
+		title = 'Somerled Creative on GitHub'
+		url = 'https://github.com/somerled-creative'
+
+	[[params.socialIcons]]
+		name = 'rss'
+		title = 'Subscribe via RSS'
+		url = '/index.xml'
+
+	[params.assets]
+		disableHLJS = false
+		favicon = 'favicon.ico'
+		favicon16x16 = 'favicon-16x16.png'
+		favicon32x32 = 'favicon-32x32.png'
+		apple_touch_icon = 'apple-touch-icon.png'
+
+	[params.fuseOpts]
+		isCaseSensitive = false
+		shouldSort = true
+		location = 0
+		distance = 1000
+		threshold = 0.4
+		minMatchCharLength = 0
+		keys = ['title', 'permalink', 'summary', 'content']
+
+[markup.goldmark.renderer]
+	unsafe = true
+
+[markup.highlight]
+	noClasses = false
+	anchorLineNos = false
+	codeFences = true
+	guessSyntax = true
+	lineNos = false
+	style = 'monokai'

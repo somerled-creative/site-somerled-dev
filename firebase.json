@@ -1,0 +1,8 @@
+{
+	"hosting": {
+		"public": "public",
+		"site": "somerled-dev",
+		"ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+		"rewrites": []
+	}
+}

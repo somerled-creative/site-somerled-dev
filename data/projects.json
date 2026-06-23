@@ -1,0 +1,26 @@
+[
+	{
+		"name": "Example Game Project",
+		"description": "A brief description of your first game project. Explain what makes it unique, the gameplay mechanics, or the technical challenges you solved.",
+		"status": "published",
+		"tech": ["Godot 4.x", "GDScript", "2D"],
+		"image": "/images/projects/example-game-cover.png",
+		"url": "https://example.com/your-game"
+	},
+	{
+		"name": "Another Game",
+		"description": "Description of your second game project. This is a placeholder to show how multiple projects appear in the card layout.",
+		"status": "development",
+		"tech": ["Godot 4.x", "GDScript", "3D"],
+		"image": "/images/projects/another-game-cover.png",
+		"url": "https://example.com/another-game"
+	},
+	{
+		"name": "Beta Project",
+		"description": "A game currently in beta testing. You can showcase works-in-progress here with a beta status badge.",
+		"status": "beta",
+		"tech": ["Godot 4.x", "C++", "GDExtension"],
+		"image": "/images/projects/beta-project-cover.png",
+		"url": "https://example.com/beta-game"
+	}
+]
