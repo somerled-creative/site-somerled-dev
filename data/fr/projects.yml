@@ -1,0 +1,29 @@
+- name: Exemple de Projet de Jeu
+  description: Une brève description de votre premier projet de jeu. Expliquez ce qui le rend unique, les mécaniques de jeu ou les défis techniques que vous avez résolus.
+  status: published
+  tech:
+    - Godot 4.x
+    - GDScript
+    - 2D
+  image: /images/projects/example-game-cover.png
+  url: https://example.com/your-game
+
+- name: Autre Jeu
+  description: Description de votre deuxième projet de jeu. Il s'agit d'un espace réservé pour montrer comment plusieurs projets apparaissent dans la mise en page des cartes.
+  status: development
+  tech:
+    - Godot 4.x
+    - GDScript
+    - 3D
+  image: /images/projects/another-game-cover.png
+  url: https://example.com/another-game
+
+- name: Projet Bêta
+  description: Un jeu actuellement en phase de tests bêta. Vous pouvez présenter des travaux en cours ici avec un badge de statut bêta.
+  status: beta
+  tech:
+    - Godot 4.x
+    - C++
+    - GDExtension
+  image: /images/projects/beta-project-cover.png
+  url: https://example.com/beta-game

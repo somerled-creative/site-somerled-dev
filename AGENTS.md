@@ -69,6 +69,7 @@ cover:
 
 - **Syntax Highlighting:** Wrap code blocks with exact language identifiers: ```gdscript, ```cpp, ```bash, or ```json.
 - **Headings Structure:** Never inject an H1 (`#`) title into the post body; the PaperMod layout handles this automatically via the frontmatter title. Structure your text using H2 (`##`) for major milestones/components and H3 (`###`) for granular logic breakdowns.
+- **Natural Writing Style:** Never use em-dashes (—) in suggested text edits, as they are perceived as AI-generated content markers. Use commas, semicolons, parentheses, or split sentences instead.
 - **GitHub & Asset Synced Markers:** 
   - Ensure clear formatting for companion GitHub repositories (e.g., `[Somerled Creative GitHub Repo](https://github.com/somerled-creative)`).
   - Explicitly flag where visual proof is needed by inserting asset placeholders like: `<!-- ASSET: Insert [Gameplay Video / Editor GIF] here to demonstrate X mechanism -->`.
@@ -79,3 +80,4 @@ cover:
 - **Do NOT ghostwrite:** Do not invent features, milestones, or stories that the user did not provide.
 - **Do NOT change technical intent:** If the user explains a specific workaround or architectural choice in Godot, do not change the code logic unless explicitly asked to optimize or fix a syntax error.
 - **Do NOT omit code:** Never truncate code blocks with `// rest of code here` unless the user did so first; preserve the full context of their technical documentation.
+- **Do NOT use em-dashes:** Never propose text containing the em-dash character (—). This punctuation mark is associated with AI-generated writing and should be avoided to maintain authentic human voice.

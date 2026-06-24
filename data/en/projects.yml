@@ -1,0 +1,49 @@
+# - name: Neon Vector Glide
+#   description: Experience the Neon Vector in this high-octane audio visual hypercasual game try for the high score!
+#   status: development
+#   tech:
+#     - Godot 4.x
+#     - GDScript
+#     - 2.5D
+#   image: /images/projects/project-cover-neon-vector-glide.en.png
+#   url: https://neon-vector-glide.somerled.dev
+
+- name: Polliwog Hop
+  description: A vertical scrolling platformer game where you control a toad jumping from one platform to another.
+  status: development
+  tech:
+    - Godot 4.x
+    - GDScript
+    - 2D
+  image: /images/projects/project-cover-polliwog-hop.en.png
+  url: https://polliwog-hop.somerled.dev
+
+- name: SCC Leaderboards
+  description: A custom leaderboards system for recording and displaying player scores and achievements.
+  status: beta
+  tech:
+    - Firebase
+    - GDScript
+    - TypeScript
+  image: /images/projects/project-cover-somerled-leaderboards.en.png
+  url: https://leaderboards.somerled.dev
+#
+# - name: Another Game
+#   description: Description of your second game project. This is a placeholder to show how multiple projects appear in the card layout.
+#   status: published
+#   tech:
+#     - Godot 4.x
+#     - GDScript
+#     - 3D
+#   image: /images/projects/another-game-cover.png
+#   url: https://example.com/another-game
+
+# - name: Beta Project
+#   description: A game currently in beta testing. You can showcase works-in-progress here with a beta status badge.
+#   status: beta
+#   tech:
+#     - Godot 4.x
+#     - C++
+#     - GDExtension
+#   image: /images/projects/beta-project-cover.png
+#   url: https://example.com/beta-game

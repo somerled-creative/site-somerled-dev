@@ -131,7 +131,8 @@
 </style>
 
 <div class="projects-grid">
-	{{- range .Site.Data.projects }}
+	{{- $lang := .Page.Lang }} {{- $projects := index .Site.Data $lang "projects"
+	}} {{- range $projects }}
 	<div class="project-card">
 		{{- if .image }}
 		<img src="{{ .image }}" alt="{{ .name }} cover" class="project-cover" />
