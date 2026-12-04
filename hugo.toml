@@ -226,8 +226,8 @@ mainsections = ['posts']
   <p style="font-size: 1.1rem; color: var(--secondary); margin-bottom: 1.5rem;">Software projects and the stories behind them</p>
 </div>
 
-Ahoy! And welcome to the Somerled Creative devlog. We are creating games and we're documenting our journey here. Read on to
-get a behind-the-scenes look at what we're doing.
+Ahoy! And welcome to Somerled Creative. We're documenting the projects we're working on here. Read on to
+get a behind-the-scenes look at what we're building.
 '''
 
   # [[params.socialIcons]]
