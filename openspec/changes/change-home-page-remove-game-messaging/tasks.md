@@ -1,7 +1,7 @@
 # Tasks: Tidy up the home page while moving away from games
 
 ## 1. Unpublish the "Somerled Creative Sets Sail" post
-- [ ] Set `draft: true` in `content/posts/2026-06-23-welcome-to-somerled-creative.md` frontmatter (keep the file; change nothing else in it)
+- [x] Set `draft: true` in `content/posts/2026-06-23-welcome-to-somerled-creative.md` frontmatter (keep the file; change nothing else in it)
 
 ## 2. Neutral front-page tagline
 - [ ] In `hugo.toml` under `[params.homeInfoParams]`, replace the tagline text "Developing Games for Fun and Profit" with "Software projects and the stories behind them", keeping the surrounding HTML intact
