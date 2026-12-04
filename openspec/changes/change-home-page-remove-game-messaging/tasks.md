@@ -4,7 +4,7 @@
 - [x] Set `draft: true` in `content/posts/2026-06-23-welcome-to-somerled-creative.md` frontmatter (keep the file; change nothing else in it)
 
 ## 2. Neutral front-page tagline
-- [ ] In `hugo.toml` under `[params.homeInfoParams]`, replace the tagline text "Developing Games for Fun and Profit" with "Software projects and the stories behind them", keeping the surrounding HTML intact
+- [x] In `hugo.toml` under `[params.homeInfoParams]`, replace the tagline text "Developing Games for Fun and Profit" with "Software projects and the stories behind them", keeping the surrounding HTML intact
 
 ## 3. Neutral welcome text
 - [ ] In `hugo.toml` under `[params.homeInfoParams]`, replace the welcome paragraph with exactly: "Ahoy! And welcome to Somerled Creative. We're documenting the projects we're working on here. Read on to get a behind-the-scenes look at what we're building."
