@@ -10,4 +10,4 @@
 - [x] In `hugo.toml` under `[params.homeInfoParams]`, replace the welcome paragraph with exactly: "Ahoy! And welcome to Somerled Creative. We're documenting the projects we're working on here. Read on to get a behind-the-scenes look at what we're building."
 
 ## 4. Verify
-- [ ] Build the site (hugo, via Docker if no local binary) and confirm: build succeeds; the post is absent from the front page, index.xml, archive, search index, tag and category pages; the new tagline and welcome text appear on the front page; no game messaging remains on the home page
+- [x] Build the site (hugo, via Docker if no local binary) and confirm: build succeeds; the post is absent from the front page, index.xml, archive, search index, tag and category pages; the new tagline and welcome text appear on the front page; no game messaging remains on the home page
