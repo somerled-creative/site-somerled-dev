@@ -25,4 +25,4 @@ jobs:
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_SOMERLEDCC_MEYW }}
-          projectId: somerled-dev
+          projectId: somerledcc-meyw

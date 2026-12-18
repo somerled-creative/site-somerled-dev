@@ -9,7 +9,7 @@ author: ["Somerled Creative"]
 # PaperMod Theme Optimization
 showToc: true
 TocOpen: false
-draft: false
+draft: true
 hidemeta: false
 comments: false
 disableHLJS: false

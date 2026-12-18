@@ -131,7 +131,7 @@
 </style>
 
 <div class="projects-grid">
-	{{- $lang := .Page.Lang }} {{- $projects := index .Site.Data $lang "projects"
+	{{- $lang := .Page.Lang }} {{- $projects := index hugo.Data $lang "projects"
 	}} {{- range $projects }}
 	<div class="project-card">
 		{{- if .image }}
