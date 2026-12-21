@@ -68,7 +68,7 @@ mainsections = ['posts']
 
 [params]
   env = 'production'
-  description = 'Godot game development technical documentation and devlog from Somerled Creative'
+  description = 'Practical notes on agentic AI research and integrations from Somerled Creative: agent workflows, specs, and evaluations.'
   author = 'Somerled Creative'
 
   defaultTheme = 'auto'
@@ -114,26 +114,6 @@ software around AI agents and write about the practical work: agent workflows, s
 <p>See what we're building on the <a href="/projects/">Projects</a> page, and read our notes in the
 <a href="/archives/">devlog</a>.</p>
 '''
-
-  # [[params.socialIcons]]
-  #   name = 'steam'
-  #   title = 'Somerled Creative on Steam'
-  #   url = 'https://steamcommunity.com/id/somerled-creative/'
-
-  # [[params.socialIcons]]
-  #   name = 'apple'
-  #   title = 'Somerled Creative on App Store'
-  #   url = 'https://apps.apple.com/us/'
-
-  # [[params.socialIcons]]
-  #   name = 'playstore'
-  #   title = 'Somerled Creative on Play Store'
-  #   url = 'https://play.google.com/store/apps/dev'
-
-  [[params.socialIcons]]
-    name = 'youtube'
-    title = 'Somerled Creative on YouTube'
-    url = 'https://www.youtube.com/@SomerledCreative'
 
   [[params.socialIcons]]
     name = 'github'
