@@ -81,6 +81,7 @@ node_modules/
 .yarn-integrity
 
 # dotenv environment variables file
+.secret.local
 .env
 
 # dataconnect generated files
