@@ -39,11 +39,6 @@ mainsections = ['posts']
     weight = 1
 
   [[languages.en.menu.main]]
-    name = 'About'
-    url = '/about/'
-    weight = 2
-
-  [[languages.en.menu.main]]
     name = 'Projects'
     url = '/projects/'
     weight = 3
@@ -68,132 +63,12 @@ mainsections = ['posts']
       url = '/search/'
       weight = 6
 
-  # [languages.es]
-  #   label = 'Español'
-  #   weight = 2
-  #   title = 'Somerled Creative'
-
-  #   [languages.es.taxonomies]
-  #     category = 'categorías'
-  #     tag = 'etiquetas'
-  #     series = 'series'
-
-  #   [[languages.es.menu.main]]
-  #     name = 'Inicio'
-  #     url = '/es/'
-  #     weight = 1
-
-  #   [[languages.es.menu.main]]
-  #     name = 'Acerca de'
-  #     url = '/es/about/'
-  #     weight = 2
-
-  #   [[languages.es.menu.main]]
-  #     name = 'Proyectos'
-  #     url = '/es/projects/'
-  #     weight = 3
-
-  #   [[languages.es.menu.main]]
-  #     name = 'Archivo'
-  #     url = '/es/archives/'
-  #     weight = 4
-
-  #   [[languages.es.menu.main]]
-  #     name = 'Etiquetas'
-  #     url = '/es/tags/'
-  #     weight = 5
-
-  #   [[languages.es.menu.main]]
-  #     name = 'Buscar'
-  #     url = '/es/search/'
-  #     weight = 6
-
-  # [languages.pt]
-  #   label = 'Português'
-  #   weight = 3
-  #   title = 'Somerled Creative'
-
-  #   [languages.pt.taxonomies]
-  #     category = 'categorias'
-  #     tag = 'etiquetas'
-  #     series = 'séries'
-
-  #   [[languages.pt.menu.main]]
-  #     name = 'Início'
-  #     url = '/pt/'
-  #     weight = 1
-
-  #   [[languages.pt.menu.main]]
-  #     name = 'Sobre'
-  #     url = '/pt/about/'
-  #     weight = 2
-
-  #   [[languages.pt.menu.main]]
-  #     name = 'Projetos'
-  #     url = '/pt/projects/'
-  #     weight = 3
-
-  #   [[languages.pt.menu.main]]
-  #     name = 'Arquivo'
-  #     url = '/pt/archives/'
-  #     weight = 4
-
-  #   [[languages.pt.menu.main]]
-  #     name = 'Etiquetas'
-  #     url = '/pt/tags/'
-  #     weight = 5
-
-  #   [[languages.pt.menu.main]]
-  #     name = 'Pesquisar'
-  #     url = '/pt/search/'
-  #     weight = 6
-
-  # [languages.fr]
-  #   label = 'Français'
-  #   weight = 4
-  #   title = 'Somerled Creative'
-
-  #   [languages.fr.taxonomies]
-  #     category = 'catégories'
-  #     tag = 'étiquettes'
-  #     series = 'séries'
-
-  #   [[languages.fr.menu.main]]
-  #     name = 'Accueil'
-  #     url = '/fr/'
-  #     weight = 1
-
-  #   [[languages.fr.menu.main]]
-  #     name = 'À propos'
-  #     url = '/fr/about/'
-  #     weight = 2
-
-  #   [[languages.fr.menu.main]]
-  #     name = 'Projets'
-  #     url = '/fr/projects/'
-  #     weight = 3
-
-  #   [[languages.fr.menu.main]]
-  #     name = 'Archive'
-  #     url = '/fr/archives/'
-  #     weight = 4
-
-  #   [[languages.fr.menu.main]]
-  #     name = 'Étiquettes'
-  #     url = '/fr/tags/'
-  #     weight = 5
-
-  #   [[languages.fr.menu.main]]
-  #     name = 'Rechercher'
-  #     url = '/fr/search/'
-  #     weight = 6
-
 [outputs]
   home = ['HTML', 'RSS', 'JSON']
 
 [params]
   env = 'production'
-  description = 'Godot game development technical documentation and devlog from Somerled Creative'
+  description = 'Practical notes on agentic AI research and integrations from Somerled Creative: agent workflows, specs, and evaluations.'
   author = 'Somerled Creative'
 
   defaultTheme = 'auto'
@@ -228,27 +103,17 @@ mainsections = ['posts']
 
 Ahoy! And welcome to Somerled Creative. We're documenting the projects we're working on here. Read on to
 get a behind-the-scenes look at what we're building.
+
+<h2 style="margin-top: 2rem;">About Somerled Creative</h2>
+
+<img src="/images/posts/scc-sets-sail-cover.jpg" alt="Sailboat at sea" style="width: 100%; max-width: 640px; margin: 0 auto 1.5rem; display: block; border-radius: 8px;" />
+
+<p>Somerled Creative is a small, family-run company focused on agentic AI research and integrations. We build
+software around AI agents and write about the practical work: agent workflows, specs, and evaluations.</p>
+
+<p>See what we're building on the <a href="/projects/">Projects</a> page, and read our notes in the
+<a href="/archives/">devlog</a>.</p>
 '''
-
-  # [[params.socialIcons]]
-  #   name = 'steam'
-  #   title = 'Somerled Creative on Steam'
-  #   url = 'https://steamcommunity.com/id/somerled-creative/'
-
-  # [[params.socialIcons]]
-  #   name = 'apple'
-  #   title = 'Somerled Creative on App Store'
-  #   url = 'https://apps.apple.com/us/'
-
-  # [[params.socialIcons]]
-  #   name = 'playstore'
-  #   title = 'Somerled Creative on Play Store'
-  #   url = 'https://play.google.com/store/apps/dev'
-
-  [[params.socialIcons]]
-    name = 'youtube'
-    title = 'Somerled Creative on YouTube'
-    url = 'https://www.youtube.com/@SomerledCreative'
 
   [[params.socialIcons]]
     name = 'github'
