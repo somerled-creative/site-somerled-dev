@@ -39,11 +39,6 @@ mainsections = ['posts']
     weight = 1
 
   [[languages.en.menu.main]]
-    name = 'About'
-    url = '/about/'
-    weight = 2
-
-  [[languages.en.menu.main]]
     name = 'Projects'
     url = '/projects/'
     weight = 3
@@ -228,6 +223,16 @@ mainsections = ['posts']
 
 Ahoy! And welcome to Somerled Creative. We're documenting the projects we're working on here. Read on to
 get a behind-the-scenes look at what we're building.
+
+<h2 style="margin-top: 2rem;">About Somerled Creative</h2>
+
+<img src="/images/posts/scc-sets-sail-cover.jpg" alt="Sailboat at sea" style="width: 100%; max-width: 640px; margin: 0 auto 1.5rem; display: block; border-radius: 8px;" />
+
+<p>Somerled Creative is a small, family-run company focused on agentic AI research and integrations. We build
+software around AI agents and write about the practical work: agent workflows, specs, and evaluations.</p>
+
+<p>See what we're building on the <a href="/projects/">Projects</a> page, and read our notes in the
+<a href="/archives/">devlog</a>.</p>
 '''
 
   # [[params.socialIcons]]
