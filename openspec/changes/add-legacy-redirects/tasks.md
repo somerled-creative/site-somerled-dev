@@ -7,4 +7,4 @@
   - `/categories/**` → `/posts/`
   - `/posts/somerled-creative-sets-sail/**` → `/posts/`
 - [x] 3. Validate the `firebase.json` is valid JSON after the edit.
-- [ ] 4. Commit the change with a descriptive message and push.
+- [x] 4. Commit the change with a descriptive message and push.
