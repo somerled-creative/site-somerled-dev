@@ -22,9 +22,14 @@ The home page SHALL show the welcome text "Ahoy! And welcome to Somerled Creativ
 - **THEN** the welcome paragraph shows the new text exactly
 - **AND** no text on the home page refers to creating games
 
-### Requirement: Menu and social links unchanged
-The home page SHALL keep the existing main menu and the YouTube, GitHub, LinkedIn and RSS links.
+### Requirement: Menu and social links
+The main menu SHALL NOT include About, and the site SHALL show only the GitHub, LinkedIn and RSS social links.
 
-#### Scenario: Links still present
+#### Scenario: Menu without About
 - **WHEN** a visitor opens the home page
-- **THEN** the main menu and the YouTube, GitHub, LinkedIn and RSS links are shown and work as before
+- **THEN** the main menu has no About item
+
+#### Scenario: Social links
+- **WHEN** a visitor opens the home page
+- **THEN** the GitHub, LinkedIn and RSS links are shown and work
+- **AND** no YouTube, Steam, App Store or Play Store link is shown
