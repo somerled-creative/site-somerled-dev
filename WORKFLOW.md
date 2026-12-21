@@ -20,10 +20,10 @@ Every post should use this YAML frontmatter structure:
 ---
 title: "Devlog #X: [Punchy, Action-Oriented Title]"
 date: YYYY-MM-DDTHH:MM:SSZ
-description: "A highly concise, technical summary of the Godot implementation or architecture for SEO and preview text."
+description: "A concise, technical summary of the workflow, tooling, or evaluation for SEO and preview text."
 slug: "devlog-x-descriptive-slug"
-categories: ["Devlog", "Godot Architecture", "Technical Documentation"]
-tags: ["Godot", "GDScript", "GDExtension", "Cpp", "GitHub"]
+categories: ["Devlog", "AI Agent Workflows", "Technical Documentation"]
+tags: ["AI Agents", "LLM", "GitHub"]
 author: ["Somerled Creative"]
 # PaperMod Theme Optimization
 showToc: true
@@ -37,7 +37,7 @@ hideSummary: false
 searchHidden: false
 cover:
   image: "images/devlog-x-cover.png"
-  alt: "Technical breakdown, editor screenshot, or gameplay capture"
+  alt: "Diagram, terminal output, or evaluation results for the post"
   caption: "Somerled Creative Devlog Visual"
   relative: false
 ---
@@ -77,18 +77,16 @@ Output directory: `public/`
 
 Use fenced code blocks with language identifiers:
 
-- `gdscript` for GDScript code
-- `cpp` for C++ code
+- `python` for Python scripts
 - `bash` for terminal commands
 - `json` for JSON configuration
+- `yaml` for YAML configuration
 
 Example:
-\`\`\`gdscript
-extends Node2D
-
-func _ready():
-    print("Hello from Godot!")
-\`\`\`
+```python
+def run_agent(task: str) -> str:
+    return agent.call(task)
+```
 
 ## Markdown Structure
 
@@ -98,10 +96,10 @@ func _ready():
 
 ## Asset Placeholders
 
-When you need to add screenshots/videos later:
+When you need to add screenshots or recordings later:
 
 ```markdown
-<!-- ASSET: Insert [Gameplay Video / Editor GIF] here to demonstrate X mechanism -->
+<!-- ASSET: Insert [Screenshot / Terminal Recording] here to demonstrate X mechanism -->
 ```
 
 ## Troubleshooting

@@ -1,3 +1,3 @@
 # Somerled Creative Website
 
-This is the internet's first impression of Somerled Creative as a game development studio.
+This is the internet's first impression of Somerled Creative, an AI research and integrations company.

@@ -1,10 +1,10 @@
 ---
 title: "Devlog #{{ .Name }}: [Descriptive Title]"
 date: {{ .Date }}
-description: "A highly concise, technical summary of the Godot implementation or architecture for SEO and preview text."
+description: "A concise, technical summary of the workflow, tooling, or evaluation covered in this post."
 slug: "{{ .File.BaseFileName }}"
-categories: ["Devlog", "Godot Architecture", "Technical Documentation"]
-tags: ["Godot", "GDScript"]
+categories: ["Devlog", "AI Agent Workflows", "Technical Documentation"]
+tags: ["AI Agents", "LLM", "GitHub"]
 author: ["Somerled Creative"]
 # PaperMod Theme Optimization
 showToc: true
@@ -18,14 +18,14 @@ hideSummary: false
 searchHidden: false
 cover:
   image: "images/{{ .File.BaseFileName }}-cover.png" # Images go in static/images/
-  alt: "Technical breakdown, editor screenshot, or gameplay capture"
+  alt: "Diagram, terminal output, or evaluation results for the post"
   caption: "Somerled Creative Devlog Visual"
   relative: false
 ---
 
 ## Overview
 
-<!-- Brief introduction to the technical topic or feature being documented -->
+<!-- Brief introduction to the workflow, tool, or technique being documented -->
 
 ## Implementation
 
