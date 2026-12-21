@@ -7,6 +7,28 @@
       "**/.*",
       "**/node_modules/**"
     ],
+    "redirects": [
+      {
+        "source": "/about/**",
+        "destination": "/#about",
+        "type": 301
+      },
+      {
+        "source": "/archives/**",
+        "destination": "/posts/",
+        "type": 301
+      },
+      {
+        "source": "/categories/**",
+        "destination": "/posts/",
+        "type": 301
+      },
+      {
+        "source": "/posts/somerled-creative-sets-sail/**",
+        "destination": "/posts/",
+        "type": 301
+      }
+    ],
     "rewrites": []
   },
   "storage": {
