@@ -2,7 +2,7 @@
 
 ## 1. Create the introductory post
 
-- [ ] 1.1 Create `content/posts/` directory and add the post file `2027-01-05-somerled-creative-a-new-journey.md` with the exact front matter and body from the proposal, then verify the file exists and contains `draft: true`
+- [x] 1.1 Create `content/posts/` directory and add the post file `2027-01-05-somerled-creative-a-new-journey.md` with the exact front matter and body from the proposal, then verify the file exists and contains `draft: true`
 
 ## 2. Verify the change
 
