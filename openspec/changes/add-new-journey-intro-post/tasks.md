@@ -6,7 +6,7 @@
 
 ## 2. Verify the change
 
-- [ ] 2.1 Run `tools/check.sh` to confirm the change passes all CI gates, then report results
+- [x] 2.1 Run `tools/check.sh` to confirm the change passes all CI gates, then report results
 
 ## Workflow follow-up
 
