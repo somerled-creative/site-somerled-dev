@@ -13,6 +13,7 @@ In the requester's words:
 
 - Add one file, `content/posts/2027-01-05-somerled-creative-a-new-journey.md`, with exactly the content below (front matter and body), with `draft: true`.
 - The cover uses the existing image `static/images/posts/scc-sets-sail-cover.jpg`; no new images.
+- Pin the Hugo version used by CI to `v0.158.0` in both Firebase Hosting workflows (engineer follow-up after implementation; this is a pin, not a version upgrade).
 - The post uses tags only (no categories) and leaves out the "Devlog #" title format and PaperMod-specific settings from the current post template, which the new theme (request #9) replaces.
 - Out of scope: publishing the post, any theme or layout change, the post template itself, and the other planned posts.
 
@@ -121,4 +122,5 @@ we'd be glad to hear from you. You can follow along through the RSS feed.
 ## Impact
 
 - The Somerled Creative website (somerled.dev): one new post file under `content/posts/`.
+- CI: the Hugo version in `.github/workflows/firebase-hosting-pull-request.yml` and `.github/workflows/firebase-hosting-merge.yml` is pinned from `latest` to `v0.158.0`.
 - No visible change on the live site until the owner publishes the post.
