@@ -10,7 +10,7 @@
 
 ## 3. Pin the Hugo version in CI (engineer follow-up)
 
-- [ ] 3.1 Set `hugo-version: "v0.158.0"` (replacing `"latest"`) in `.github/workflows/firebase-hosting-pull-request.yml` and `.github/workflows/firebase-hosting-merge.yml`, then verify a production and a draft build with Hugo v0.158.0
+- [x] 3.1 Set `hugo-version: "v0.158.0"` (replacing `"latest"`) in `.github/workflows/firebase-hosting-pull-request.yml` and `.github/workflows/firebase-hosting-merge.yml`, then verify a production and a draft build with Hugo v0.158.0
 
 ## Workflow follow-up
 
